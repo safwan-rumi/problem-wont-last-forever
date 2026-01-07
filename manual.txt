@@ -1,0 +1,6 @@
+git init
+git add README.md
+git commit -m ""
+git branch -M main
+git remote add origin https://github.com/safwan-rumi/problem-wont-last-forever.git
+git push -u origin main
